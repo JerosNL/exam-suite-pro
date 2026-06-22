@@ -1,0 +1,12 @@
+# Python environment artifacts
+__pycache__/
+*.pyc
+
+# Local application state
+autosave.exam
+*.json
+*.pdf
+
+# OS specific files
+.DS_Store
+Thumbs.db
